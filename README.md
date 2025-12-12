@@ -1,6 +1,6 @@
 # shunz-api 🐚
 
-**shunz-api** is a lightweight and fast **UNZip API** service written entirely in Bash. It provides a simple HTTP interface to extract ZIP archives and retrieve file contents as base64-encoded data.
+A lightweight SHell UNZip API service written entirely in Bash. It provides a simple HTTP interface to extract ZIP archives and retrieve file contents as base64-encoded data.
 
 ## Features
 
