@@ -8,14 +8,6 @@
 *   **Lightweight:** Minimal overhead, suitable for containerized environments.
 *   **Container-Ready:** Perfect for self-hosting.
 
-## Prerequisites
-
-*   `bash` (v4.0+)
-*   `unzip` command-line utility
-*   `socat` for HTTP server functionality
-*   `base64` utility
-*   `file` command (for MIME type detection)
-
 ## Quick Start
 
 ```bash
@@ -39,10 +31,10 @@ Extracts a uploaded ZIP file and returns file contents as base64-encoded data.
   "errors": [string],
   "files": [
     {
+      "path": "dir/example.txt",
       "name": "example.txt",
-      "extension": "txt",
       "size": 1234,
-      "data": "base64-encoded-content"
+      "base64": "base64-encoded-content"
     }
   ]
 }
