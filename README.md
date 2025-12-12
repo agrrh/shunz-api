@@ -27,8 +27,8 @@ Extracts a uploaded ZIP file and returns file contents as base64-encoded data.
 **Response Format:**
 ```json
 {
-  "success": boolean,
-  "errors": [string],
+  "success": true,
+  "errors": ["error messages", "if any"],
   "files": [
     {
       "path": "dir/example.txt",
